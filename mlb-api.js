@@ -554,7 +554,7 @@ async function handler(lambdaEvent = {}) {
         return {
             statusCode: 200,
             team: lambdaEvent.team,
-            retryInterval: result?.retryInterval ?? 60,
+            retryInterval: result.retryInterval,
             body: JSON.stringify({
                 ok: true,
                 event: eventType,
